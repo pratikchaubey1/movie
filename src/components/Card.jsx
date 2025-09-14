@@ -9,11 +9,11 @@ function Card({ data, loading }) {
             key={index}
             className="bg-white rounded-3xl shadow-xl overflow-hidden transform transition duration-500 hover:scale-105 hover:shadow-2xl"
           >
-            <img
+            {/* <img
               src={item.Poster}
               alt={item.Title}
               className="h-60 w-full object-contain p-6 bg-gray-100 transition-transform duration-500 hover:scale-110"
-            />
+            /> */}
             <div className="p-6 flex flex-col gap-3">
               <h1 className="text-lg font-bold text-gray-900 truncate">{item.Title}</h1>
               <p className="text-sm uppercase tracking-wide font-semibold text-indigo-600">{item.Type}</p>

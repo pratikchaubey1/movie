@@ -22,12 +22,14 @@ function App() {
       setloading(false);
     }
   };
-
+  
   useEffect(() => {
     if (search.trim() !== '') {
       fetchdata();
     }
   }, [search]);
+
+
 
   return (
     <div>
